@@ -1,20 +1,20 @@
-**Project Description**
+**Project Description** <br />
 Anolis is the underlying project for the XPize and Vize resource switchers for Windows XP and Vista respectivly. The codebase allows for the easy swapping around of resources within Win32 executables and other files.
 
 ### Project Links
-[http://www.anol.is](http://www.anol.is) - Anolis main website (under construction). Thanks to Arni Gunnar for helping me with getting into the Icelandic DNS
-[http://www.xpize.net](http://www.xpize.net) - xpize website
+[http://www.anol.is](http://www.anol.is) - Anolis main website (under construction). Thanks to Arni Gunnar for helping me with getting into the Icelandic DNS <br />
+[http://www.xpize.net](http://www.xpize.net) - xpize website <br />
 [http://www.vizeos.net](http://www.vizeos.net) - Vize website
 
 # Roadmap and Timeline
-**2008-07** - I took over XPize and Vize from XPero (who's a great sport!)
-**2008-08** - Work starts on Anolis to replace ResHacker-based deployments
-**2008-12** - Alpha releases of Resourcer made on New Years' Eve
-**2009-01** - A second alpha release of Resourcer
-**2009-02** - Stable Beta release of Resourcer and Anolis.Gui, which resulted in a beta of xpize 5
-**2009-05** - xpize 5 Beta 2 was the first public beta of xpize 5, well received.
-**2009-07** - xpize 5 Release 3 released, Vize 2 beta released, work begins on Sevenize
-**2009-08** - xpize 5 Release 6 done, Resourcer 0.9 done. Things are going to be on hold for a while.
+**2008-07** - I took over XPize and Vize from XPero (who's a great sport!) <br />
+**2008-08** - Work starts on Anolis to replace ResHacker-based deployments <br />
+**2008-12** - Alpha releases of Resourcer made on New Years' Eve <br />
+**2009-01** - A second alpha release of Resourcer <br />
+**2009-02** - Stable Beta release of Resourcer and Anolis.Gui, which resulted in a beta of xpize 5 <br />
+**2009-05** - xpize 5 Beta 2 was the first public beta of xpize 5, well received. <br />
+**2009-07** - xpize 5 Release 3 released, Vize 2 beta released, work begins on Sevenize <br />
+**2009-08** - xpize 5 Release 6 done, Resourcer 0.9 done. Things are going to be on hold for a while. <br />
 **2011-01** - Resourcer 0.95 should be released in January. 
 
 # Project Arrangement
@@ -49,13 +49,13 @@ A program used to create packages to be installed by Anolis.Installer
 Presently a little program that doesn't do anything particularly special when it comes to patching the uxtheme.dll file in Windows. Later versions will use an intelligent and heuristic patching method.
 
 # Misc
-Apparently on 2008-12-31 Anolis was ranked the 187th most popular project on Codeplex by weekly pageviews.
-...but by 2009-02-36 it dropped down to 223rd place.
+Apparently on 2008-12-31 Anolis was ranked the 187th most popular project on Codeplex by weekly pageviews. <br />
+...but by 2009-02-36 it dropped down to 223rd place. <br />
 In March 2009 it hovered in the early-200s
 
 # Links and Friends
 
-[http://www.istartedsomething.com](http://www.istartedsomething.com) - Long Zheng
-[http://www.withinwindows.com/](http://www.withinwindows.com/) - Rafael Rivera
-[http://deepxw.blogspot.com/](http://deepxw.blogspot.com/) - deepxw
+[http://www.istartedsomething.com](http://www.istartedsomething.com) - Long Zheng <br />
+[http://www.withinwindows.com/](http://www.withinwindows.com/) - Rafael Rivera <br />
+[http://deepxw.blogspot.com/](http://deepxw.blogspot.com/) - deepxw <br />
 [http://www.w3bbo.com](http://www.w3bbo.com) - Me
